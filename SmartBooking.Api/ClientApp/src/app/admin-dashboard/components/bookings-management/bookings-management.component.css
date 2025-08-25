@@ -1,0 +1,21 @@
+.section-card {
+  margin: 20px;
+}
+
+.spacer {
+  flex: 1 1 auto;
+}
+
+.error-message {
+  display: flex;
+  align-items: center;
+  background-color: #ffebee;
+  color: #c62828;
+  padding: 12px;
+  border-radius: 4px;
+  margin: 16px 0;
+}
+
+.error-message mat-icon {
+  margin-right: 8px;
+}
